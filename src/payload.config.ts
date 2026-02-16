@@ -38,6 +38,9 @@ export default buildConfig({
       connectionString: process.env.DATABASE_URL || '',
     },
   }),
+  graphQL: {
+    disableIntrospectionInProduction: false,
+  },
   sharp,
   plugins: [
     s3Storage({
