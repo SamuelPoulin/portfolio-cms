@@ -723,7 +723,7 @@ async function PostCount({ payload }) {
 
 ## Import Map
 
-Payload generates an import map at `app/(payload)/admin/importMap.js` that resolves all component paths.
+Payload generates an import map at `app/(payload)/importMap.js` that resolves all component paths.
 
 **Regenerate manually:**
 

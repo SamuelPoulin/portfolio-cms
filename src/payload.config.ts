@@ -28,6 +28,9 @@ export default buildConfig({
       baseDir: path.resolve(dirname),
     },
   },
+  routes: {
+    admin: '/',
+  },
   collections: [Users, Media, Documents, Projects, Skills],
   globals: [HeaderAlert, LandingPageDescription, AboutMe],
   editor: lexicalEditor(),
